@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "real-estate-pakistan": {
+      "command": "node",
+      "args": [
+        "e:/Projects/real-estate-mcp/dist/index.js"
+      ]
+    }
+  }
+}

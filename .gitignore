@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+.env
+debug.log
+test-schema.js
+test-schema.ts
